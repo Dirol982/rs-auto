@@ -356,14 +356,14 @@ section.s{padding:120px 0;position:relative}
 /* Instagram in-app browser and mobile Chrome: prevent fixed action bar overflow. */
 @media (max-width:720px){
   html,body{max-width:100%;overflow-x:clip}
-  .mbar{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(108px,auto);gap:8px;width:100%;max-width:100%;box-sizing:border-box;flex-wrap:nowrap;padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
-  .mbar .sum{min-width:0;overflow:hidden}
+  .mbar{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,132px);gap:8px;width:100%;max-width:100%;box-sizing:border-box;flex-wrap:nowrap;padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
+  .mbar .sum{min-width:0;overflow:hidden;max-width:100%}
   .mbar .sum b{font-size:clamp(15px,4.2vw,22px);white-space:nowrap}
-  .mbar a.call{width:44px;height:46px;min-width:0}
-  .mbar .btn{height:46px;min-width:0;max-width:100%;width:100%;font-size:clamp(11px,3.2vw,13px);padding:7px 9px;white-space:normal;overflow-wrap:anywhere}
+  .mbar a.call{width:44px;height:46px;min-width:0;max-width:100%}
+  .mbar .btn{box-sizing:border-box;overflow:hidden;letter-spacing:0;justify-self:stretch;height:46px;min-width:0;max-width:100%;width:100%;font-size:clamp(11px,3.2vw,13px);padding:7px 9px;white-space:normal;overflow-wrap:anywhere}
 }
 @media (max-width:360px){
-  .mbar{grid-template-columns:minmax(0,1fr) 40px minmax(94px,auto);gap:6px;padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
+  .mbar{grid-template-columns:minmax(0,1fr) 40px minmax(0,108px);gap:6px;padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
   .mbar a.call{width:40px;height:44px}
   .mbar .sum b{font-size:15px}
 }
